@@ -96,8 +96,8 @@ export function Feature({ room, config }: Props) {
         <ConfettiLayer />
         <h1 className="ml-title">{DECKS["most-likely"].emoji} mesh-most-likely</h1>
         <p className="ml-tagline">
-          The universal icebreaker. Open this page on every phone in the room, pick a deck, and vote
-          together.
+          The universal icebreaker. Tap Invite to bring in every phone around you, pick a deck, and
+          vote together.
         </p>
 
         {!name.trim() && (
